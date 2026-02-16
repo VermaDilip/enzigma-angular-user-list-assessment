@@ -4,7 +4,7 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## 🔗 Live Demo
 
-👉 [View Live Application](https://app.netlify.com/projects/assessment-by-enzigma/overview)
+👉 [View Live Application](https://assessment-by-enzigma.netlify.app/)
 
 ## Development server
 
